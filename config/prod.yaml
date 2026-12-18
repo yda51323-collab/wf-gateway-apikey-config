@@ -1,0 +1,12 @@
+# Ant International - WF API integration config
+organization: Ant International
+project: wf-api-gateway
+domains:
+  - smarthospital.cn
+  - bianquehealth.com
+env: PROD
+api:
+  keyType: irak
+  clientId: wf-smarthospital-prod-2026
+  apiKey: irak_PROD_d2Ytc21hcnRob3NwaXRhbC1wcm9kLTIwMjY_fv2o7QsIObhMSJGlegbW9Xd8nmNt3LnlOds1mQukmRzVhqiwLMNSHvwfauOKqoUK
+  endpoint: https://api.smarthospital.cn/v1/gateway
